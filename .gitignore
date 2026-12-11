@@ -1,0 +1,72 @@
+# Arquivos do Sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.npm
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.env
+
+# Logs
+*.log
+logs/
+
+# Builds
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Temporários
+temp/
+tmp/
+*.tmp
+*.bak
+*.backup
+
+# Sensitive files
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+
+# IDE specific
+.vscode/settings.json
+.vscode/extensions.json
+
+# Git
+.git/
+.gitconfig
+
+# Docs
+.md~
+*.md.bak
