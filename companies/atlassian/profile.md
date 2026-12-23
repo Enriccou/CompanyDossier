@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇦🇺 Austrália |
+| **País** | AU |
 | **Localização** | Sydney, AU |
 | **Site** | [https://atlassian.com](https://atlassian.com) |
-| **GitHub** | [https://github.com/atlassian](https://github.com/atlassian) |
+| **GitHub** | [https://atlassian.co/githubm/github](https://atlassian.co/githubm/github) |
 | **LinkedIn** | [empresa/atlassian](https://linkedin.com/company/atlassian) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://atlassian.gupy.io](https://atlassian.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/atlassian/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Developer tools company
+
 
 ## Produto Principal
 
-Jira, Confluence, Bitbucket
+Atlassian
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

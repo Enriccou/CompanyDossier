@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/resultadosdigitais](https://github.com/resultadosdigitais) |
 | **LinkedIn** | [empresa/rd-station](https://linkedin.com/company/rd-station) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://rd station.gupy.io](https://rd station.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/rd station/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, JavaScript, Go
@@ -34,3 +42,4 @@ RD Station Platform
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

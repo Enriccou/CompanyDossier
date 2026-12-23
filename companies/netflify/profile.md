@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/netlify](https://github.com/netlify) |
 | **LinkedIn** | [empresa/netlify](https://linkedin.com/company/netlify) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://netflify.gupy.io](https://netflify.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/netflify/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** TypeScript, JavaScript, Go
@@ -34,3 +42,4 @@ Netlify CI/CD
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

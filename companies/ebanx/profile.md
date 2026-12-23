@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/ebanxtech](https://github.com/ebanxtech) |
 | **LinkedIn** | [empresa/ebanx](https://linkedin.com/company/ebanx) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://ebanx.gupy.io](https://ebanx.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/ebanx/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, Java, Go
@@ -34,3 +42,4 @@ EBANX Payment Platform
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

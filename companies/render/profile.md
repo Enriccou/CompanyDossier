@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/render](https://github.com/render) |
 | **LinkedIn** | [empresa/render](https://linkedin.com/company/render) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://render.gupy.io](https://render.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/render/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Node.js, Python, Go
@@ -34,3 +42,4 @@ Render Platform
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

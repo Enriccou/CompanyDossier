@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇬🇧 Reino Unido |
+| **País** | GB |
 | **Localização** | Londres, UK |
 | **Site** | [https://canonical.com](https://canonical.com) |
-| **GitHub** | [https://github.com/canonical](https://github.com/canonical) |
+| **GitHub** | [https://canonical.co/githubm/github](https://canonical.co/githubm/github) |
 | **LinkedIn** | [empresa/canonical](https://linkedin.com/company/canonical) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://canonical.gupy.io](https://canonical.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/canonical/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Open source company (Ubuntu)
+
 
 ## Produto Principal
 
-Ubuntu, Open Source
+Canonical
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

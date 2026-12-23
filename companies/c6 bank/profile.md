@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/c6bank](https://github.com/c6bank) |
 | **LinkedIn** | [empresa/c6-bank](https://linkedin.com/company/c6-bank) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://c6 bank.gupy.io](https://c6 bank.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/c6 bank/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Java, Kotlin, Python
@@ -34,3 +42,4 @@ C6 Account, Cards
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | Mountain View, CA |
 | **Site** | [https://google.com](https://google.com) |
-| **GitHub** | [https://github.com/google](https://github.com/google) |
+| **GitHub** | [https://google.co/githubm/github](https://google.co/githubm/github) |
 | **LinkedIn** | [empresa/google](https://linkedin.com/company/google) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://google.gupy.io](https://google.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/google/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Mecanismo de busca e plataforma de cloud computing
+
 
 ## Produto Principal
 
-Google Search, Google Cloud
+Google
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Fundada em 1998 por Larry Page e Sergey Brin, Google revolucionou a busca na internet. Hoje é subsidiária da Alphabet Inc. e líder em publicidade digital. Mantém escritórios no Brasil desde cedo.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Missão: organizar informações do mundo. Valores: autonomia, menos hierarquia, inovação, 20% do tempo para projetos pessoais (tradição). Mas desde 2025, exige presença no escritório 3 dias por semana.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Rodada 'Googleyness' avalia alinhamento com cultura. Processo inclui programação, design de sistemas e cultura. Prepare histórias sobre projeto inovador. Google valoriza colaboração e pensamento criativo. Estude Google's OKR methodology.
+

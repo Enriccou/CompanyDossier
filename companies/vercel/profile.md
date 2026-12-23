@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://vercel.com](https://vercel.com) |
-| **GitHub** | [https://github.com/vercel](https://github.com/vercel) |
+| **GitHub** | [https://vercel.co/githubm/github](https://vercel.co/githubm/github) |
 | **LinkedIn** | [empresa/vercel](https://linkedin.com/company/vercel) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://vercel.gupy.io](https://vercel.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/vercel/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Plataforma para web moderno
+
 
 ## Produto Principal
 
-Vercel Platform, Next.js
+Vercel
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

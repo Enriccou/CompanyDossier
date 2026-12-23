@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://cloudflare.com](https://cloudflare.com) |
-| **GitHub** | [https://github.com/cloudflare](https://github.com/cloudflare) |
+| **GitHub** | [https://cloudflare.co/githubm/github](https://cloudflare.co/githubm/github) |
 | **LinkedIn** | [empresa/cloudflare](https://linkedin.com/company/cloudflare) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://cloudflare.gupy.io](https://cloudflare.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/cloudflare/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-CDN e network
+
 
 ## Produto Principal
 
-CloudFlare CDN, Workers
+CloudFlare
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

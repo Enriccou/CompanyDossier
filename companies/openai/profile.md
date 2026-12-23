@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://openai.com](https://openai.com) |
-| **GitHub** | [https://github.com/openai](https://github.com/openai) |
+| **GitHub** | [https://openai.co/githubm/github](https://openai.co/githubm/github) |
 | **LinkedIn** | [empresa/openai](https://linkedin.com/company/openai) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://openai.gupy.io](https://openai.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/openai/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Empresa de AI e pesquisa
+
 
 ## Produto Principal
 
-ChatGPT, GPT-4, DALL-E
+OpenAI
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Fundada em 2015 como non-profit pesquisa AI. Criou GPT-4 e ChatGPT. Transformou inteligência artificial. Modelo hybrid profit/non-profit.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Pesquisa de ponta, segurança AI, inovação. Foco em AGI responsável.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Demonstre paixão por AI/ML. Histórias sobre pesquisa ou contribuições a open-source. Prepare sobre ética em AI. OpenAI valoriza rigor técnico e pensamento crítico.
+

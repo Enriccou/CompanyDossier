@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇬🇧 Reino Unido |
+| **País** | GB |
 | **Localização** | Londres, UK |
 | **Site** | [https://revolut.com](https://revolut.com) |
-| **GitHub** | [https://github.com/revolut](https://github.com/revolut) |
+| **GitHub** | [https://revolut.co/githubm/github](https://revolut.co/githubm/github) |
 | **LinkedIn** | [empresa/revolut](https://linkedin.com/company/revolut) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://revolut.gupy.io](https://revolut.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/revolut/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-FinTech de banking digital
+
 
 ## Produto Principal
 
-Revolut App, Cards
+Revolut
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/digitalocean](https://github.com/digitalocean) |
 | **LinkedIn** | [empresa/digitalocean](https://linkedin.com/company/digitalocean) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://digitalocean.gupy.io](https://digitalocean.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/digitalocean/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, Go, JavaScript
@@ -34,3 +42,4 @@ DO Droplets, Apps
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/cogni-ai](https://github.com/cogni-ai) |
 | **LinkedIn** | [empresa/cogni](https://linkedin.com/company/cogni) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://cogni.gupy.io](https://cogni.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/cogni/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, JavaScript
@@ -34,3 +42,4 @@ Cogni Platform
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

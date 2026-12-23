@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 EUA |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://salesforce.com](https://salesforce.com) |
-| **GitHub** | [https://github.com/salesforceiq](https://github.com/salesforceiq) |
+| **GitHub** | [https://salesforce.co/githubm/github](https://salesforce.co/githubm/github) |
 | **LinkedIn** | [empresa/salesforce](https://linkedin.com/company/salesforce) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://salesforce.gupy.io](https://salesforce.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/salesforce/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-CRM cloud
+
 
 ## Produto Principal
 
-Salesforce CRM
+Salesforce
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

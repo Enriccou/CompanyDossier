@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/heroku](https://github.com/heroku) |
 | **LinkedIn** | [empresa/heroku](https://linkedin.com/company/heroku) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://heroku.gupy.io](https://heroku.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/heroku/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, JavaScript, Ruby
@@ -34,3 +42,4 @@ Heroku Dyno
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | Seattle, WA |
 | **Site** | [https://auth0.com](https://auth0.com) |
-| **GitHub** | [https://github.com/auth0](https://github.com/auth0) |
+| **GitHub** | [https://auth0.co/githubm/github](https://auth0.co/githubm/github) |
 | **LinkedIn** | [empresa/auth0](https://linkedin.com/company/auth0) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://auth0.gupy.io](https://auth0.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/auth0/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Plataforma de autenticação
+
 
 ## Produto Principal
 
-Auth0 Platform
+Auth0
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

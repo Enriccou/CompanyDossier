@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | Menlo Park, CA |
 | **Site** | [https://meta.com](https://meta.com) |
-| **GitHub** | [https://github.com/facebookresearch](https://github.com/facebookresearch) |
+| **GitHub** | [https://meta.co/githubm/github](https://meta.co/githubm/github) |
 | **LinkedIn** | [empresa/meta](https://linkedin.com/company/meta) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://meta.gupy.io](https://meta.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/meta/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Rede social, metaverso e AI
+
 
 ## Produto Principal
 
-Facebook, Instagram, WhatsApp, Threads
+Meta
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Fundada em 2004 como Facebook por Mark Zuckerberg. Empresa de redes sociais e agora metaverso. Rebranding para Meta em 2021.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Conexão, inovação rápida, experiência. 'Move fast and break things' (evolui). Foco em escala e tecnologia.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Prepare sobre metaverso e visão de Meta. Histórias sobre iteração rápida. Foco em dados e A/B testing. Meta valoriza experimentação.
+

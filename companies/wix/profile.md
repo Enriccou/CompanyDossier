@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/wix](https://github.com/wix) |
 | **LinkedIn** | [empresa/wix](https://linkedin.com/company/wix) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://wix.gupy.io](https://wix.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/wix/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** JavaScript, TypeScript, Java
@@ -34,3 +42,4 @@ Wix Platform
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

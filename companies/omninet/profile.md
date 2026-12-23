@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/omie](https://github.com/omie) |
 | **LinkedIn** | [empresa/omie](https://linkedin.com/company/omie) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://omninet.gupy.io](https://omninet.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/omninet/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, Java, JavaScript
@@ -34,3 +42,4 @@ Omie ERP
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

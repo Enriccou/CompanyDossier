@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/vultr](https://github.com/vultr) |
 | **LinkedIn** | [empresa/vultr](https://linkedin.com/company/vultr) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://vultr.gupy.io](https://vultr.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/vultr/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, Go, C++
@@ -34,3 +42,4 @@ Vultr Cloud
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

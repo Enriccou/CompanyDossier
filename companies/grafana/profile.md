@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇸🇪 Suécia |
+| **País** | SE |
 | **Localização** | Estocolmo, SE |
 | **Site** | [https://grafana.com](https://grafana.com) |
-| **GitHub** | [https://github.com/grafana](https://github.com/grafana) |
+| **GitHub** | [https://grafana.co/githubm/github](https://grafana.co/githubm/github) |
 | **LinkedIn** | [empresa/grafana](https://linkedin.com/company/grafana) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://grafana.gupy.io](https://grafana.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/grafana/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Plataforma de observabilidade
+
 
 ## Produto Principal
 
-Grafana Dashboards, Loki
+Grafana
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

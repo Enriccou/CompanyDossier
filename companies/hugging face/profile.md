@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/huggingface](https://github.com/huggingface) |
 | **LinkedIn** | [empresa/hugging-face](https://linkedin.com/company/hugging-face) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://hugging face.gupy.io](https://hugging face.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/hugging face/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, TypeScript
@@ -34,3 +42,4 @@ Hugging Face Hub
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

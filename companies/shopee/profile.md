@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇸🇬 Singapura |
+| **País** | SG |
 | **Localização** | Singapura, SG |
 | **Site** | [https://shopee.sg](https://shopee.sg) |
-| **GitHub** | [https://github.com/shopee](https://github.com/shopee) |
+| **GitHub** | [https://shopee.sg](https://shopee.sg) |
 | **LinkedIn** | [empresa/shopee](https://linkedin.com/company/shopee) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://shopee.gupy.io](https://shopee.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/shopee/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-E-commerce plataforma
+
 
 ## Produto Principal
 
-Shopee App
+Shopee
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

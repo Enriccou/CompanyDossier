@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/deliveryhero](https://github.com/deliveryhero) |
 | **LinkedIn** | [empresa/delivery-hero](https://linkedin.com/company/delivery-hero) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://delivery hero.gupy.io](https://delivery hero.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/delivery hero/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Java, Python, Go
@@ -34,3 +42,4 @@ Delivery Hero Platform
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

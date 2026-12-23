@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://pagerduty.com](https://pagerduty.com) |
-| **GitHub** | [https://github.com/pagerduty](https://github.com/pagerduty) |
+| **GitHub** | [https://pagerduty.co/githubm/github](https://pagerduty.co/githubm/github) |
 | **LinkedIn** | [empresa/pagerduty](https://linkedin.com/company/pagerduty) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://pagerduty.gupy.io](https://pagerduty.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/pagerduty/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Incident response
+
 
 ## Produto Principal
 
-PagerDuty Platform
+PagerDuty
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://github.com](https://github.com) |
-| **GitHub** | [https://github.com/github](https://github.com/github) |
+| **GitHub** | [https://github.co/githubm/github](https://github.co/githubm/github) |
 | **LinkedIn** | [empresa/github](https://linkedin.com/company/github) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://github.gupy.io](https://github.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/github/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Plataforma de desenvolvimento
+
 
 ## Produto Principal
 
-GitHub Repositories, Actions
+GitHub
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

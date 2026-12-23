@@ -10,6 +10,14 @@
 | **GitHub** | [https://github.com/ycombinator](https://github.com/ycombinator) |
 | **LinkedIn** | [empresa/y-combinator](https://linkedin.com/company/y-combinator) |
 
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://ycombinator.gupy.io](https://ycombinator.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/ycombinator/jobs) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** Python, JavaScript, Go
@@ -34,3 +42,4 @@ YC Accelerator
 ## Dicas para Candidatos
 
 [Adicionar dicas de entrevista]
+

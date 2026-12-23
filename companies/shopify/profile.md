@@ -4,33 +4,42 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇨🇦 Canadá |
+| **País** | CA |
 | **Localização** | Ottawa, ON |
 | **Site** | [https://shopify.com](https://shopify.com) |
-| **GitHub** | [https://github.com/shopify](https://github.com/shopify) |
+| **GitHub** | [https://shopify.co/githubm/github](https://shopify.co/githubm/github) |
 | **LinkedIn** | [empresa/shopify](https://linkedin.com/company/shopify) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://shopify.gupy.io](https://shopify.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/shopify/jobs) |
 
 ## Stack de Tecnologia
 
-- **Linguagens:** Ruby, JavaScript, Python
+- **Linguagens:** Ruby, JavaScript, Go, Python
 - **Infraestrutura:** AWS, Kubernetes, Docker
 
 ## Sobre a Empresa
 
-Plataforma de e-commerce
+
 
 ## Produto Principal
 
-Shopify Store
+Shopify
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

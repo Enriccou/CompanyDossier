@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://twilio.com](https://twilio.com) |
-| **GitHub** | [https://github.com/twilio](https://github.com/twilio) |
+| **GitHub** | [https://twilio.co/githubm/github](https://twilio.co/githubm/github) |
 | **LinkedIn** | [empresa/twilio](https://linkedin.com/company/twilio) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://twilio.gupy.io](https://twilio.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/twilio/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Communication API
+
 
 ## Produto Principal
 
-Twilio SMS, Voice, Video
+Twilio
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

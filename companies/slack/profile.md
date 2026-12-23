@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 Estados Unidos |
+| **País** | US |
 | **Localização** | San Francisco, CA |
 | **Site** | [https://slack.com](https://slack.com) |
-| **GitHub** | [https://github.com/slackhq](https://github.com/slackhq) |
+| **GitHub** | [https://slack.co/githubm/github](https://slack.co/githubm/github) |
 | **LinkedIn** | [empresa/slack](https://linkedin.com/company/slack) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://slack.gupy.io](https://slack.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/slack/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Plataforma de comunicação
+
 
 ## Produto Principal
 
-Slack Workspace
+Slack
 
 ## Contexto & História
 
-[A serem adicionados detalhes sobre a história da empresa]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[A serem adicionados valores e cultura]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[A serem adicionadas dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+

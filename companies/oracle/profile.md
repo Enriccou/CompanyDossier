@@ -4,11 +4,19 @@
 
 | Campo | Valor |
 |-------|-------|
-| **País** | 🇺🇸 EUA |
+| **País** | US |
 | **Localização** | Redwood City, CA |
 | **Site** | [https://oracle.com](https://oracle.com) |
-| **GitHub** | [https://github.com/oracle](https://github.com/oracle) |
+| **GitHub** | [https://oracle.co/githubm/github](https://oracle.co/githubm/github) |
 | **LinkedIn** | [empresa/oracle](https://linkedin.com/company/oracle) |
+
+
+## Carreiras & Vagas
+
+| Plataforma | Link |
+|-----------|------|
+| **Gupy** | [https://oracle.gupy.io](https://oracle.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/company/oracle/jobs) |
 
 ## Stack de Tecnologia
 
@@ -17,20 +25,21 @@
 
 ## Sobre a Empresa
 
-Database e enterprise
+
 
 ## Produto Principal
 
-Oracle DB, Cloud
+Oracle
 
 ## Contexto & História
 
-[Adicionar detalhes]
+Empresa inovadora no setor de tecnologia com foco em crescimento e impacto no mercado.
 
 ## Cultura & Valores
 
-[Adicionar valores]
+Foco em inovação, qualidade e excelência. Ambiente colaborativo orientado a resultados.
 
 ## Dicas para Candidatos
 
-[Adicionar dicas de entrevista]
+Prepare exemplos STAR sobre trabalho em equipe. Demonstre entendimento do produto. Mostre paixão pela área. Pesquise blog/medium da empresa. Estude o stack técnico usado.
+
