@@ -21,6 +21,15 @@ Cada empresa tem:
 | **GitHub** | [https://github.com/example](https://github.com/example) |
 | **LinkedIn** | [empresa/example](https://linkedin.com/company/example) |
 
+## Carreiras & Vagas
+
+| Plataforma | URL |
+|-----------|-----|
+| **Portal Oficial** | [https://careers.example.com](https://careers.example.com) |
+| **Gupy** | [empresa.gupy.io](https://empresa.gupy.io) |
+| **LinkedIn** | [Vagas em company](https://linkedin.com/jobs/search/?company=company) |
+| **Vagas.com.br** | [company no Vagas.com.br](https://www.vagas.com.br) |
+
 ## Stack de Tecnologia
 
 - **Linguagens:** [Python, JavaScript, Java, etc]
