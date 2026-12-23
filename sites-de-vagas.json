@@ -1,0 +1,347 @@
+﻿{
+    "jobBoards":  [
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita (básica)",
+                          "url":  "https://www.linkedin.com/jobs",
+                          "type":  "Job Board",
+                          "name":  "LinkedIn Jobs",
+                          "language":  "PT/EN",
+                          "focus":  "Corporativo, Tech, Liderança"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "80K+ vagas/mês",
+                          "cost":  "Gratuita (candidato)",
+                          "url":  "https://gupy.io",
+                          "type":  "ATS",
+                          "name":  "Gupy",
+                          "language":  "PT",
+                          "focus":  "Grandes empresas"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://br.indeed.com",
+                          "type":  "Agregador",
+                          "name":  "Indeed Brasil",
+                          "language":  "PT",
+                          "focus":  "Geral"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita (básica)",
+                          "url":  "https://www.infojobs.com.br",
+                          "type":  "Job Board",
+                          "name":  "InfoJobs",
+                          "language":  "PT",
+                          "focus":  "Operacional, Comercial"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://www.vagas.com.br",
+                          "type":  "Job Board",
+                          "name":  "Vagas.com.br",
+                          "language":  "PT",
+                          "focus":  "Geral, Nível superior"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "Médio",
+                          "cost":  "Paga (assinatura)",
+                          "url":  "https://www.catho.com.br",
+                          "type":  "Job Board",
+                          "name":  "Catho",
+                          "language":  "PT",
+                          "focus":  "Geral"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "45K vagas",
+                          "cost":  "Gratuita (candidato)",
+                          "url":  "https://vagas.solides.com.br",
+                          "type":  "ATS",
+                          "name":  "Sólides",
+                          "language":  "PT",
+                          "focus":  "Empresas médias/grandes"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://www.trabalhabrasil.com.br",
+                          "type":  "Gratuita Pública",
+                          "name":  "Trabalha Brasil",
+                          "language":  "PT",
+                          "focus":  "Nível de entrada, Suporte"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "Variável",
+                          "cost":  "Gratuita",
+                          "url":  "https://www.sine.gov.br",
+                          "type":  "Pública",
+                          "name":  "SINE / Emprega Brasil",
+                          "language":  "PT",
+                          "focus":  "Gratuita, Local"
+                      },
+                      {
+                          "category":  "brasil-geral",
+                          "volume":  "270K+ vagas",
+                          "cost":  "Gratuita",
+                          "url":  "https://www.empregos.com.br",
+                          "type":  "Agregador",
+                          "name":  "Empregos.com.br",
+                          "language":  "PT",
+                          "focus":  "Geral"
+                      },
+                      {
+                          "category":  "brasil-tech",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (dev)",
+                          "url":  "https://revelo.com.br",
+                          "type":  "Plataforma Tech",
+                          "name":  "Revelo",
+                          "language":  "PT/EN",
+                          "focus":  "Devs remotos internacionais"
+                      },
+                      {
+                          "category":  "brasil-tech",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://coodesh.com",
+                          "type":  "Plataforma Tech",
+                          "name":  "Coodesh",
+                          "language":  "PT/EN",
+                          "focus":  "Devs, Tech"
+                      },
+                      {
+                          "category":  "brasil-tech",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://geekhunter.com.br",
+                          "type":  "Plataforma Tech",
+                          "name":  "GeekHunter",
+                          "language":  "PT",
+                          "focus":  "Tech, Devs"
+                      },
+                      {
+                          "category":  "brasil-tech",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://www.programathor.com.br",
+                          "type":  "Comunidade",
+                          "name":  "Programathor",
+                          "language":  "PT",
+                          "focus":  "Devs, Tech"
+                      },
+                      {
+                          "category":  "brasil-tech",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://trampos.co",
+                          "type":  "Comunitário",
+                          "name":  "Trampos",
+                          "language":  "PT",
+                          "focus":  "Tech, Design, Marketing"
+                      },
+                      {
+                          "category":  "brasil-tech",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://remotar.com.br",
+                          "type":  "Job Board Remoto",
+                          "name":  "Remotar",
+                          "language":  "PT",
+                          "focus":  "100% remoto"
+                      },
+                      {
+                          "category":  "brasil-tech",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://radardevaga.com.br",
+                          "type":  "Agregador",
+                          "name":  "Radar de Vaga",
+                          "language":  "PT",
+                          "focus":  "Tech"
+                      },
+                      {
+                          "category":  "internacional-remoto",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://weworkremotely.com",
+                          "type":  "Job Board",
+                          "name":  "We Work Remotely",
+                          "language":  "EN",
+                          "focus":  "Remoto internacional"
+                      },
+                      {
+                          "category":  "internacional-remoto",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita (Premium: US.95/mês)",
+                          "url":  "https://remoteok.io",
+                          "type":  "Job Board",
+                          "name":  "Remote OK",
+                          "language":  "EN",
+                          "focus":  "100% remoto"
+                      },
+                      {
+                          "category":  "internacional-remoto",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://remotive.io",
+                          "type":  "Job Board",
+                          "name":  "Remotive",
+                          "language":  "EN",
+                          "focus":  "Remoto com curadoria"
+                      },
+                      {
+                          "category":  "internacional-remoto",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://wellfound.com",
+                          "type":  "Plataforma Startups",
+                          "name":  "Wellfound (ex-AngelList)",
+                          "language":  "EN",
+                          "focus":  "Startups, Remoto"
+                      },
+                      {
+                          "category":  "internacional-remoto",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (Premium: US/mês)",
+                          "url":  "https://himalayas.app",
+                          "type":  "Job Board",
+                          "name":  "Himalayas",
+                          "language":  "EN",
+                          "focus":  "Remoto com filtros avançados"
+                      },
+                      {
+                          "category":  "internacional-remoto",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita",
+                          "url":  "https://remote.co",
+                          "type":  "Job Board",
+                          "name":  "Remote.co",
+                          "language":  "EN",
+                          "focus":  "Remoto internacional"
+                      },
+                      {
+                          "category":  "internacional-remoto",
+                          "volume":  "Médio",
+                          "cost":  "Paga (US.95/mês)",
+                          "url":  "https://www.flexjobs.com",
+                          "type":  "Job Board Premium",
+                          "name":  "FlexJobs",
+                          "language":  "EN",
+                          "focus":  "Remoto com vetting"
+                      },
+                      {
+                          "category":  "tech-vetting",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (dev)",
+                          "url":  "https://www.toptal.com",
+                          "type":  "Plataforma Tech",
+                          "name":  "Toptal",
+                          "language":  "EN",
+                          "focus":  "Devs sênior+ (vetting 3%)"
+                      },
+                      {
+                          "category":  "tech-vetting",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (dev)",
+                          "url":  "https://arc.dev",
+                          "type":  "Plataforma Tech",
+                          "name":  "Arc.dev",
+                          "language":  "EN",
+                          "focus":  "Devs sênior+ (vetting técnico)"
+                      },
+                      {
+                          "category":  "tech-vetting",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (dev)",
+                          "url":  "https://www.turing.com",
+                          "type":  "Plataforma Tech",
+                          "name":  "Turing",
+                          "language":  "EN",
+                          "focus":  "Devs pleno+ (matching IA)"
+                      },
+                      {
+                          "category":  "tech-vetting",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (dev)",
+                          "url":  "https://gun.io",
+                          "type":  "Rede Pre-vetted",
+                          "name":  "Gun.io",
+                          "language":  "EN",
+                          "focus":  "Devs pleno+ pre-avaliados"
+                      },
+                      {
+                          "category":  "tech-vetting",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (dev)",
+                          "url":  "https://lemon.io",
+                          "type":  "Rede Pre-vetted",
+                          "name":  "Lemon.io",
+                          "language":  "EN",
+                          "focus":  "Devs pleno+ pre-avaliados"
+                      },
+                      {
+                          "category":  "freelance",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita (fees: 10-20%)",
+                          "url":  "https://www.upwork.com",
+                          "type":  "Plataforma Freelance",
+                          "name":  "Upwork",
+                          "language":  "EN",
+                          "focus":  "Projetos internacionais"
+                      },
+                      {
+                          "category":  "freelance",
+                          "volume":  "Médio",
+                          "cost":  "Gratuita (fees: 10%)",
+                          "url":  "https://www.braintrust.com",
+                          "type":  "Comunidade Freelance",
+                          "name":  "Braintrust",
+                          "language":  "EN",
+                          "focus":  "Devs, Designers, etc"
+                      },
+                      {
+                          "category":  "estagio",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://www.nube.com.br",
+                          "type":  "Plataforma Estágio",
+                          "name":  "Nube Estágio",
+                          "language":  "PT",
+                          "focus":  "Estágio nível médio/técnico"
+                      },
+                      {
+                          "category":  "publico",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://ec.europa.eu/eures",
+                          "type":  "Portal Governo",
+                          "name":  "EURES (Europa)",
+                          "language":  "EN",
+                          "focus":  "Vagas UE"
+                      },
+                      {
+                          "category":  "publico",
+                          "volume":  "Alto",
+                          "cost":  "Gratuita",
+                          "url":  "https://www.jobbank.gc.ca",
+                          "type":  "Portal Governo",
+                          "name":  "Job Bank (Canadá)",
+                          "language":  "EN",
+                          "focus":  "Vagas Canadá"
+                      }
+                  ],
+    "lastUpdated":  "2026-12-23",
+    "version":  "1.0",
+    "total":  34
+}

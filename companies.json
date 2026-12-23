@@ -1,0 +1,2572 @@
+﻿{
+    "companies":  [
+                      {
+                          "size":  "large",
+                          "site":  "https://nubank.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Nubank",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Java",
+                                        "Kotlin",
+                                        "Python"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://barte.app",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Barte",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://pagaleve.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Pagaleve",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://contasimples.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Conta Simples",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://belvo.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Belvo",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://z1.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Z1",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://malga.io",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Malga",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://zippi.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Zippi",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://ngcash.io",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "NG.Cash",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://picpay.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "PicPay",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://neon.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Neon",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Kotlin",
+                                        "Java",
+                                        "Python"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://clara.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Clara",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://creditas.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Creditas",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://credential.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Credential",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://stone.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Stone",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://arcoeducacao.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Arco Educação",
+                          "sector":  "edtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://kiwify.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Kiwify",
+                          "sector":  "edtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://passeidireto.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Passei Direto",
+                          "sector":  "edtech",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://kenzie.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Kenzie Academy",
+                          "sector":  "edtech",
+                          "stack":  [
+                                        "JavaScript",
+                                        "TypeScript",
+                                        "Python"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://principia.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Principia",
+                          "sector":  "edtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://shopper.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Shopper",
+                          "sector":  "ecommerce",
+                          "stack":  [
+                                        "Java",
+                                        "Kotlin",
+                                        "Python"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://kovi.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Kovi",
+                          "sector":  "ecommerce",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://loggi.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Loggi",
+                          "sector":  "ecommerce",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://uds.com.br",
+                          "location":  "Brasília, DF",
+                          "type":  "consultoria",
+                          "name":  "UDS Tecnologia",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://cognizant.com/br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Cognizant",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "TypeScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://infosys.com/brazil",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Infosys",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://tcs.com/br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "TCS",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        ".NET"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://techmahindra.com/br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Tech Mahindra",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://dextra.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Dextra",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Kotlin",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://consultoriadevcore.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "DevCore",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://bixtecnologia.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "BIX Tecnologia",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://otenbrasil.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "OT3N Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://zoila.com.br",
+                          "location":  "Manaus, AM",
+                          "type":  "consultoria",
+                          "name":  "Zoila",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "TypeScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://infinittech.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Infinit Tech",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://nexgensolucoes.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Nexgen Soluções",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        ".NET"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://marlabs.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Marlabs",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://premiersoft.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Premiersoft",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://capgemini.com/br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Capgemini Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://deloitte.com/br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Deloitte Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://pwc.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "PWC Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://ey.com/pt_br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "EY Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://kpmg.com/br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "KPMG Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://telepatia.ai",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Telepatia",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://sami.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Sami",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://horuss.ai",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Horuss AI",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "TypeScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://conexasaude.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Conexa Saúde",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://memed.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Memed",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://medway.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Medway",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://archomedical.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Archo Medical",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://workai.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Workai",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://adros.ai",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Adros",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://beepsaude.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Beep Saúde",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://solinftec.com.br",
+                          "location":  "Araçatuba, SP",
+                          "type":  "startup",
+                          "name":  "Solinftec",
+                          "sector":  "agritech",
+                          "stack":  [
+                                        "C++",
+                                        "Python",
+                                        "IoT"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://agrolend.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "fintech",
+                          "name":  "Agrolend",
+                          "sector":  "agritech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://agrotools.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Agrotools",
+                          "sector":  "agritech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://grupoagtech.com.br",
+                          "location":  "São José do Rio Preto, SP",
+                          "type":  "consultoria",
+                          "name":  "Grupo AgTech",
+                          "sector":  "agritech",
+                          "stack":  [
+                                        "C++",
+                                        "Python",
+                                        "IoT"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://nutripar.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Nutripar",
+                          "sector":  "agritech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://geofarm.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Geofarm",
+                          "sector":  "agritech",
+                          "stack":  [
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://climate.com/fieldview",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "Climate FieldView",
+                          "sector":  "agritech",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://truechange.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "TrueChange",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Mendix",
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://flymedia.io",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Fly Media",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "TypeScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://pipefy.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Pipefy",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Ruby on Rails",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://pixeon.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Pixeon",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "C#",
+                                        ".NET",
+                                        "Python"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://tivita.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Tivita",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://usabit.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Usabit",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Salesforce"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://mirantetech.com.br",
+                          "location":  "Brasília, DF",
+                          "type":  "consultoria",
+                          "name":  "Mirante Tecnologia",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://bry.com.br",
+                          "location":  "Florianópolis, SC",
+                          "type":  "consultoria",
+                          "name":  "Bry",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://brq.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "BRQ Digital",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        ".NET",
+                                        "Python"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://db1.com.br",
+                          "location":  "Maringá, PR",
+                          "type":  "consultoria",
+                          "name":  "DB1",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://ciandt.com",
+                          "location":  "Campinas, SP",
+                          "type":  "consultoria",
+                          "name":  "CI\u0026T",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://locaweb.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Locaweb",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://resultadosdigitais.com.br",
+                          "location":  "Florianópolis, SC",
+                          "type":  "startup",
+                          "name":  "Resultados Digitais",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://agendor.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Agendor",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://napp.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Napp",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://clicksing.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Clicksing",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://olx.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "OLX Brasil",
+                          "sector":  "marketplace",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://americanas.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "Americanas",
+                          "sector":  "ecommerce",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://tivit.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "TIVIT",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        ".NET"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://accenture.com/br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Accenture Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://wellhub.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Wellhub",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://alice.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Alice",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://justos.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Justos",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://loft.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Loft",
+                          "sector":  "marketplace",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://strata.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Strata Engenharia",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://b2brazil.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "B2Brazil",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://google.com",
+                          "location":  "Mountain View, CA",
+                          "type":  "enterprise",
+                          "name":  "Google",
+                          "sector":  "bigtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://amazon.com",
+                          "location":  "Seattle, WA",
+                          "type":  "enterprise",
+                          "name":  "Amazon",
+                          "sector":  "bigtech",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "C++"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://microsoft.com",
+                          "location":  "Redmond, WA",
+                          "type":  "enterprise",
+                          "name":  "Microsoft",
+                          "sector":  "bigtech",
+                          "stack":  [
+                                        "C#",
+                                        "Python",
+                                        "TypeScript",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://meta.com",
+                          "location":  "Menlo Park, CA",
+                          "type":  "enterprise",
+                          "name":  "Meta",
+                          "sector":  "bigtech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://apple.com",
+                          "location":  "Cupertino, CA",
+                          "type":  "enterprise",
+                          "name":  "Apple",
+                          "sector":  "bigtech",
+                          "stack":  [
+                                        "Swift",
+                                        "Objective-C",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://nvidia.com",
+                          "location":  "Santa Clara, CA",
+                          "type":  "enterprise",
+                          "name":  "NVIDIA",
+                          "sector":  "bigtech",
+                          "stack":  [
+                                        "CUDA",
+                                        "C++",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://openai.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "OpenAI",
+                          "sector":  "ai",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://databricks.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Databricks",
+                          "sector":  "data",
+                          "stack":  [
+                                        "Python",
+                                        "Scala",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://brex.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Brex",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://coinbase.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Coinbase",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://ramp.com",
+                          "location":  "New York, NY",
+                          "type":  "startup",
+                          "name":  "Ramp",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://vercel.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Vercel",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "JavaScript",
+                                        "TypeScript"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://linear.app",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Linear",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "TypeScript",
+                                        "React",
+                                        "Node.js"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://figma.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Figma",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "TypeScript",
+                                        "React",
+                                        "WebAssembly"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://slack.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "enterprise",
+                          "name":  "Slack",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "TypeScript",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://twilio.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Twilio",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://auth0.com",
+                          "location":  "Seattle, WA",
+                          "type":  "startup",
+                          "name":  "Auth0",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://stripe.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Stripe",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Go",
+                                        "Ruby"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://shopify.com",
+                          "location":  "Ottawa, ON",
+                          "type":  "startup",
+                          "name":  "Shopify",
+                          "sector":  "ecommerce",
+                          "stack":  [
+                                        "Ruby",
+                                        "JavaScript",
+                                        "Go",
+                                        "Python"
+                                    ],
+                          "country":  "CA"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://github.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "enterprise",
+                          "name":  "GitHub",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Python",
+                                        "Go",
+                                        "Ruby"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://gitlab.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "GitLab",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "Ruby",
+                                        "Go",
+                                        "JavaScript",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://supabase.com",
+                          "location":  "Londres, UK",
+                          "type":  "startup",
+                          "name":  "Supabase",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "TypeScript",
+                                        "JavaScript",
+                                        "Python"
+                                    ],
+                          "country":  "GB"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://prisma.io",
+                          "location":  "Berlim, DE",
+                          "type":  "startup",
+                          "name":  "Prisma",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Node.js",
+                                        "Python"
+                                    ],
+                          "country":  "DE"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://hashicorp.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "HashiCorp",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "Go",
+                                        "Python",
+                                        "TypeScript"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://cloudflare.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "CloudFlare",
+                          "sector":  "infrastructure",
+                          "stack":  [
+                                        "Rust",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://elastic.co",
+                          "location":  "Mountain View, CA",
+                          "type":  "startup",
+                          "name":  "Elasticsearch",
+                          "sector":  "data",
+                          "stack":  [
+                                        "Java",
+                                        "JavaScript",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://mongodb.com",
+                          "location":  "New York, NY",
+                          "type":  "startup",
+                          "name":  "MongoDB",
+                          "sector":  "data",
+                          "stack":  [
+                                        "C++",
+                                        "JavaScript",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://redis.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Redis",
+                          "sector":  "data",
+                          "stack":  [
+                                        "C",
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://datadog.com",
+                          "location":  "New York, NY",
+                          "type":  "startup",
+                          "name":  "Datadog",
+                          "sector":  "monitoring",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://pagerduty.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "PagerDuty",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://sendgrid.com",
+                          "location":  "Denver, CO",
+                          "type":  "startup",
+                          "name":  "SendGrid",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://notion.so",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Notion",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "TypeScript",
+                                        "JavaScript",
+                                        "React"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://miro.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Miro",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "JavaScript",
+                                        "TypeScript",
+                                        "Go"
+                                    ],
+                          "country":  "RU/US"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://cursor.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Cursor",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Rust",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://raycast.com",
+                          "location":  "Zurique, CH",
+                          "type":  "startup",
+                          "name":  "Raycast",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Swift",
+                                        "Python"
+                                    ],
+                          "country":  "CH"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://anthropic.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Anthropic",
+                          "sector":  "ai",
+                          "stack":  [
+                                        "Python",
+                                        "C++",
+                                        "CUDA"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://oracle.com",
+                          "location":  "Redwood City, CA",
+                          "type":  "enterprise",
+                          "name":  "Oracle",
+                          "sector":  "enterprise",
+                          "stack":  [
+                                        "Java",
+                                        "C",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://sap.com",
+                          "location":  "Walldorf, DE",
+                          "type":  "enterprise",
+                          "name":  "SAP",
+                          "sector":  "enterprise",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "ABAP"
+                                    ],
+                          "country":  "DE"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://salesforce.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "enterprise",
+                          "name":  "Salesforce",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Apex",
+                                        "JavaScript",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://adobe.com",
+                          "location":  "San Jose, CA",
+                          "type":  "enterprise",
+                          "name":  "Adobe",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "JavaScript",
+                                        "C++",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://airbnb.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Airbnb",
+                          "sector":  "marketplace",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://uber.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Uber",
+                          "sector":  "mobility",
+                          "stack":  [
+                                        "Python",
+                                        "Go",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://atlassian.com",
+                          "location":  "Sydney, AU",
+                          "type":  "startup",
+                          "name":  "Atlassian",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "Java",
+                                        "JavaScript",
+                                        "Python"
+                                    ],
+                          "country":  "AU"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://jetbrains.com",
+                          "location":  "Praga, CZ",
+                          "type":  "startup",
+                          "name":  "JetBrains",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "Kotlin",
+                                        "Java",
+                                        "Python"
+                                    ],
+                          "country":  "CZ"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://deliveryhero.com",
+                          "location":  "Berlim, DE",
+                          "type":  "startup",
+                          "name":  "Delivery Hero",
+                          "sector":  "logistics",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "DE"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://revolut.com",
+                          "location":  "Londres, UK",
+                          "type":  "startup",
+                          "name":  "Revolut",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Java",
+                                        "Kotlin",
+                                        "Python"
+                                    ],
+                          "country":  "GB"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://sumup.com",
+                          "location":  "Berlim, DE",
+                          "type":  "startup",
+                          "name":  "SumUp",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "DE"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://enpal.de",
+                          "location":  "Berlim, DE",
+                          "type":  "startup",
+                          "name":  "Enpal",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "TypeScript"
+                                    ],
+                          "country":  "DE"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://mistral.ai",
+                          "location":  "Paris, FR",
+                          "type":  "startup",
+                          "name":  "Mistral AI",
+                          "sector":  "ai",
+                          "stack":  [
+                                        "Python",
+                                        "C++",
+                                        "CUDA"
+                                    ],
+                          "country":  "FR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://huggingface.co",
+                          "location":  "Paris, FR",
+                          "type":  "startup",
+                          "name":  "Hugging Face",
+                          "sector":  "ai",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript"
+                                    ],
+                          "country":  "FR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://canonical.com",
+                          "location":  "Londres, UK",
+                          "type":  "startup",
+                          "name":  "Canonical",
+                          "sector":  "devtools",
+                          "stack":  [
+                                        "Python",
+                                        "C",
+                                        "Go"
+                                    ],
+                          "country":  "GB"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://ing.com",
+                          "location":  "Amsterdã, NL",
+                          "type":  "enterprise",
+                          "name":  "ING",
+                          "sector":  "finance",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Kotlin"
+                                    ],
+                          "country":  "NL"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://grafana.com",
+                          "location":  "Estocolmo, SE",
+                          "type":  "startup",
+                          "name":  "Grafana",
+                          "sector":  "monitoring",
+                          "stack":  [
+                                        "Go",
+                                        "TypeScript",
+                                        "Python"
+                                    ],
+                          "country":  "SE"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://grab.com",
+                          "location":  "Singapura, SG",
+                          "type":  "startup",
+                          "name":  "Grab",
+                          "sector":  "mobility",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "SG"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://shopee.sg",
+                          "location":  "Singapura, SG",
+                          "type":  "startup",
+                          "name":  "Shopee",
+                          "sector":  "ecommerce",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "TypeScript"
+                                    ],
+                          "country":  "SG"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://gojek.com",
+                          "location":  "Jacarta, ID",
+                          "type":  "startup",
+                          "name":  "Gojek",
+                          "sector":  "mobility",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Go"
+                                    ],
+                          "country":  "ID"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://flexport.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Flexport",
+                          "sector":  "logistics",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://astranis.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Astranis",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "C++",
+                                        "Python"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://fivetran.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Fivetran",
+                          "sector":  "data",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Go"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://crunchbase.com",
+                          "location":  "San Francisco, CA",
+                          "type":  "startup",
+                          "name":  "Crunchbase",
+                          "sector":  "data",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "US"
+                      },
+                      {
+                          "size":  "small",
+                          "site":  "https://pluggy.ai",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Pluggy",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.asaas.com",
+                          "location":  "Joinville, SC",
+                          "type":  "startup",
+                          "name":  "Asaas",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.ifood.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "iFood",
+                          "sector":  "marketplace",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "JavaScript"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.vtex.com",
+                          "location":  "Rio de Janeiro, RJ",
+                          "type":  "startup",
+                          "name":  "VTEX",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "TypeScript",
+                                        "Python",
+                                        "Java"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.quintoandar.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "QuintoAndar",
+                          "sector":  "proptech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.tractian.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Tractian",
+                          "sector":  "industrial-ai",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.olist.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Olist",
+                          "sector":  "saas",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://www.gigu.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "GigU",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://getenter.ai",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Enter",
+                          "sector":  "legal-ai",
+                          "stack":  [
+                                        "Python",
+                                        "TypeScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://www.tactian.ai",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Tactian",
+                          "sector":  "hr-tech",
+                          "stack":  [
+                                        "Python",
+                                        "JavaScript",
+                                        "Go"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.mercadolibre.com.br",
+                          "location":  "Buenos Aires, AR",
+                          "type":  "startup",
+                          "name":  "Mercado Libre",
+                          "sector":  "marketplace",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "JavaScript"
+                                    ],
+                          "country":  "AR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.qualitydigital.com.br",
+                          "location":  "Rio de Janeiro, RJ",
+                          "type":  "enterprise",
+                          "name":  "Quality Digital",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "C#",
+                                        ".NET",
+                                        "Go",
+                                        "TypeScript",
+                                        "Java",
+                                        "React",
+                                        "Angular"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.nuvemshop.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Nuvemshop",
+                          "sector":  "ecommerce",
+                          "stack":  [
+                                        "TypeScript",
+                                        "React",
+                                        "Python",
+                                        "Node.js"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.portoseguro.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "Porto Seguro",
+                          "sector":  "seguros",
+                          "stack":  [
+                                        "Kotlin",
+                                        "Java",
+                                        ".NET",
+                                        "Python",
+                                        "React",
+                                        "Azure",
+                                        "AWS"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://iconsolutions.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "ICON Solutions",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        ".NET",
+                                        "Blazor",
+                                        "VTEX",
+                                        "React",
+                                        "Python",
+                                        "AWS"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.bradesco.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "Bradesco",
+                          "sector":  "financeiro",
+                          "stack":  [
+                                        "Java",
+                                        "TypeScript",
+                                        "Python",
+                                        "Angular",
+                                        "React",
+                                        "Spring Boot",
+                                        "Kafka"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.unimedbh.com.br",
+                          "location":  "Belo Horizonte, MG",
+                          "type":  "cooperativa",
+                          "name":  "Unimed-BH",
+                          "sector":  "healthtech",
+                          "stack":  [
+                                        "JavaScript",
+                                        "Angular",
+                                        ".NET",
+                                        "MySQL",
+                                        "SQL Server"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.clickbus.com.br",
+                          "location":  "Belo Horizonte, MG",
+                          "type":  "startup",
+                          "name":  "ClickBus",
+                          "sector":  "marketplace",
+                          "stack":  [
+                                        "Flutter",
+                                        "Python",
+                                        "AWS",
+                                        "Apache Airflow",
+                                        "Spark",
+                                        "dbt"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://rockencantech.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "Rock Encantech",
+                          "sector":  "retail-tech",
+                          "stack":  [
+                                        "Python",
+                                        "PHP",
+                                        "Node.js",
+                                        "React",
+                                        "PostgreSQL",
+                                        "AWS"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.dbccompany.com.br",
+                          "location":  "Ivoti, RS",
+                          "type":  "consultoria",
+                          "name":  "DBC Company",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "React.js",
+                                        "Java",
+                                        "SQL Server",
+                                        "Salesforce"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.mjv.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "MJV Technology \u0026 Innovation",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "React",
+                                        "Spring Boot"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.santander.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "Santander Brasil",
+                          "sector":  "financeiro",
+                          "stack":  [
+                                        "Java",
+                                        "TypeScript",
+                                        "Python",
+                                        "Angular",
+                                        "React",
+                                        "Node.js"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.stefanini.com/pt-br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Stefanini Brasil",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "DevOps",
+                                        "Dados",
+                                        "Segurança",
+                                        "React"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.totvs.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "TOTVS",
+                          "sector":  "software",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "SQL",
+                                        "Oracle",
+                                        "PostgreSQL",
+                                        "Azure"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.btgpactual.com",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "BTG Pactual",
+                          "sector":  "financeiro",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        ".NET",
+                                        "AWS",
+                                        "Kubernetes",
+                                        "React"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://www.recargapay.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "startup",
+                          "name":  "RecargaPay",
+                          "sector":  "fintech",
+                          "stack":  [
+                                        "Java",
+                                        "Spring Boot",
+                                        "PostgreSQL",
+                                        "Kafka",
+                                        "AWS"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://www.x-testing.com.br",
+                          "location":  "Salvador, BA",
+                          "type":  "consultoria",
+                          "name":  "X-Testing",
+                          "sector":  "qualidade",
+                          "stack":  [
+                                        "Java",
+                                        "SQL",
+                                        "Postman",
+                                        "Teste Funcional"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.cwi.com.br",
+                          "location":  "Porto Alegre, RS",
+                          "type":  "consultoria",
+                          "name":  "CWI Software",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Angular",
+                                        "Cobol",
+                                        "Oracle",
+                                        "Azure"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.keeggo.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "consultoria",
+                          "name":  "Keeggo",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Qualidade",
+                                        "Cibersegurança",
+                                        "Cloud"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.adecco.com.br",
+                          "location":  "São Paulo, SP",
+                          "type":  "enterprise",
+                          "name":  "Adecco",
+                          "sector":  "rh",
+                          "stack":  [
+                                        "Windows",
+                                        "Infrastructure",
+                                        "Virtualization"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.argenta.com.br",
+                          "location":  "Alvorada, RS",
+                          "type":  "enterprise",
+                          "name":  "ARGENTA",
+                          "sector":  "energia",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "Scrum",
+                                        "Gestão de Projetos"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://www.zallpy.com.br",
+                          "location":  "Florianópolis, SC",
+                          "type":  "startup",
+                          "name":  "Zallpy Digital",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "DevOps",
+                                        "Data",
+                                        "BI",
+                                        "QA"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.stefanini.com/latam",
+                          "location":  "Brasília, DF",
+                          "type":  "consultoria",
+                          "name":  "Stefanini LATAM",
+                          "sector":  "consultoria",
+                          "stack":  [
+                                        "Java",
+                                        "Python",
+                                        "AI",
+                                        "Cloud",
+                                        "Segurança"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "large",
+                          "site":  "https://www.mondelez.com.br",
+                          "location":  "Curitiba, PR",
+                          "type":  "enterprise",
+                          "name":  "MDL",
+                          "sector":  "consumo",
+                          "stack":  [
+                                        "Python",
+                                        "Java",
+                                        "Data",
+                                        "Analytics"
+                                    ],
+                          "country":  "BR"
+                      },
+                      {
+                          "size":  "medium",
+                          "site":  "https://www.totvs.com",
+                          "location":  "Brasília, DF",
+                          "type":  "enterprise",
+                          "name":  "TOTVS Brasil Central",
+                          "sector":  "software",
+                          "stack":  [
+                                        "Java",
+                                        "SQL",
+                                        "Oracle",
+                                        "ERP"
+                                    ],
+                          "country":  "BR"
+                      }
+                  ],
+    "lastUpdated":  "2026-12-17",
+    "version":  "1.0",
+    "total":  180
+}
